@@ -1,0 +1,288 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+#heads{
+    
+    height:auto;
+    display:flex;
+    flex-direction:row;
+    border:1px solid rgb(249, 246, 246);
+    background-color:white;
+    position:fixed;
+    top:0px;
+    border:1px solid rgb(249, 246, 246);
+    width:100%;
+ }
+.logo img{ 
+    padding:21px 20px 29px 25px ;
+    
+    width:auto;
+    height:54px;
+ }
+
+.navbar7{
+     height:80px;
+     padding-left:20px;
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    justify-content:space-around;
+     align-items:center;
+ 
+ 
+
+}
+.navbar7 a{
+    text-decoration:none;
+    color:rgb(53, 52, 52);
+    font-weight:bold;
+    font-size:18px;
+    font-family:roboto ,arial;
+    margin-left:8px;
+}
+.navbar7 sup{
+    color:rgb(246, 85, 112);
+}
+
+
+.search-container{
+   background-color:lightblue;
+   margin:20px 30px 25px 20px;
+   display:flex;
+   justify-content:center;
+    border:1px solid #ccc;
+   border-radius:5px;
+    background-color: #fcfcfc;
+    overflow:hidden;
+    height:45px;
+   
+}
+.search-container span{
+     font-size:25px!important;  /*!important for the overriden of the default value of search icon*/
+    align-items:center;
+    font-size:48px;
+     padding:12px;
+    font-size:17px;
+    color:rgb(145, 144, 144);
+    margin-right:-1px;
+    border-right:0px;
+    
+
+  
+}
+.inputs{
+    font-size:17px;
+     letter-spacing: 2px;
+     padding:15px 10px;
+     border:none;
+    
+}
+
+.side{
+
+    display:flex;
+    flex:1;
+    justify-content:space-around;
+    align-items:center;
+    gap:20px;
+}
+.side p{
+    font-size:12px;
+}
+
+
+/* main part */
+.banner{
+ padding:30px 10px 0px 0px;
+
+}
+.banner img{
+   margin:50px 0px 0px 0px;
+    background-color:lightpink;
+    display:block;
+    height:400px;
+    width:100%;
+    object-fit:cover;
+   
+   
+}
+
+
+
+.offer{
+  height:auto;
+  width:100%;
+ }
+
+
+
+.offer p{
+    margin:40px 0px 30px 30px;
+    color:rgb(62, 65, 82);
+     display:block;
+    width:100%;
+        font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-size:28.8px;
+    padding:10px 80px;
+    font-weight:700;
+    letter-spacing:4.32px;
+
+}
+.offer_image{
+
+  width:100%; 
+  /* container poori screen ki width le lega */
+
+  display:grid; 
+  /* is div ke andar jo bhi images hain wo grid layout me arrange hongi */
+
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); 
+  /* 
+  repeat() → columns ko bar-bar likhne ki zarurat nahi
+  auto-fit → screen me jitni jagah hogi utne columns automatically ban jayenge
+  minmax(150px,1fr) →
+        minimum width = 150px (image isse chhoti nahi hogi)
+        maximum width = 1fr (remaining space equally divide ho jayegi)
+  */
+
+  gap:10px; 
+  /* images ke beech me 10px ka space hoga */
+
+}
+
+
+.offer_image img{
+
+  width:100%; 
+  /* image apne grid column ki poori width le legi */
+
+  height:auto; 
+  /* image ki height automatically adjust hogi taaki image stretch na ho */
+
+}
+
+
+
+@media(max-width:900px)
+{
+    .offer_image,.wear_image{ 
+         
+    grid-template-columns:repeat(3,1fr);/* tablet screen pr sirf 3 pic dekhingi*/
+    gap:0;
+
+    }
+} 
+@media(max-width:600px){
+    .offer_image,.wear_image{
+        grid-template-columns:repeat(2,1fr);/*for mobile*/
+    }
+    
+}
+
+
+.wears{
+      margin:0px;
+      width:auto;
+      box-sizing:border-box;
+      margin-bottom:80px;
+  }
+.wears p{
+    margin: 38px 0px 20px 10px;
+    color:rgb(85, 87, 98);
+     display:block;
+    width:100%;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-size:29px;
+    padding:10px 80px 40px 20px; 
+    font-weight:700;
+    letter-spacing:4.35px;
+  
+}
+.wear_image{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:10px;
+
+}
+.wear_image img{
+    width:100%;
+    height:auto;
+}
+
+
+/*  footer start*/
+
+.footer_container{
+    display:flex;
+    gap:60px;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    
+    width:100%;
+
+}
+.first_link{
+    display:flex;
+    flex-direction:column;
+}
+.head1{
+
+    font-size:12px;
+    font-weight:700;
+    color:black;
+    text-decoration-color: rgb(40, 44, 63);
+}
+.first_link p,p{
+    margin-top:px;
+    font-size:15px;
+   color: rgb(105, 107, 121);
+   cursor:pointer;
+    padding:2px;
+   
+}
+.gender{
+    margin-top:20px;
+}
+
+.second_link{
+ 
+    display:flex;
+    flex-direction:column;
+  
+}
+ .head2{
+      font-size:13px;
+    font-weight:700;
+    color:black;
+    text-decoration-color: rgb(40, 44, 63);
+}
+.contact_us{
+    margin-top:20px;
+}
+.playstore{
+    display:inline-block;
+}
+.playstore img{
+    margin-top:20px;
+    height:48.5px;
+    width:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.social_m{
+    display:flex;
+    margin-top:30px;
+    gap:40;
+    
+}
+.social_m i{
+    margin-top:20px;
+    width:20px;
+    height:10px;
+
+}
+
+
+
+

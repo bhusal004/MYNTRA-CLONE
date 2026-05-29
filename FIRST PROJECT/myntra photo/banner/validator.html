@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="validation.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=check" />
+</head>
+<body>
+
+  <div class="container">
+    <form class="form">
+      <h2>Login</h2>
+    
+
+      <!-- Email -->
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="text" id="email" required placeholder="Enter your email">
+        <small class="error-message">read instruction for email</small>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" reqiured placeholder="Enter your password">
+        <small class="error-message">read instruction for password</small>
+      </div>
+      
+
+      <button type="submit">Submit</button>
+
+      <div  class="submiteed"> SUBMITTED
+        <span class="material-symbols-outlined"class="check">check
+       </span>
+      </div>
+      
+      </div>
+      
+    </form>
+    <script src="validation.js"></script>
+  </div>
+
+</body>
+</html>
